@@ -60,7 +60,7 @@ input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); ou
 /* ---------- welcome */
 .welcome { position: fixed; inset: var(--bar-h) 0 0 0; z-index: 25; overflow-y: auto; display: flex; padding: 40px 32px; background: var(--bg); }
 .w-grid { margin: auto; width: 100%; max-width: 1120px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: 64px; align-items: center; }
-.welcome h1 { font-size: clamp(32px, 4.2vw, 50px); line-height: 1.06; letter-spacing: -0.03em; max-width: 13em; }
+.welcome h2 { font-size: clamp(32px, 4.2vw, 50px); line-height: 1.06; letter-spacing: -0.03em; max-width: 13em; }
 .lede { margin: 18px 0 28px; max-width: 30em; font-size: 17px; color: var(--ink-2); }
 .try { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 16px; font-size: 14px; color: var(--ink-3); }
 .examples { display: flex; gap: 8px; flex-wrap: wrap; }
